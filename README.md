@@ -1,22 +1,23 @@
-Automated testing CI runs unit tests automatically on every code push using GitHub Actions.
+User management API provides endpoints to create, read, update, and delete users.
 
 What it does
-This project provides a Python calculator module with test suites. It runs continuous integration checks to verify code correctness before merge.
+This application exposes a REST API built with FastAPI for managing user accounts in memory. Automated testing runs on every push using GitHub Actions with code coverage enforcement.
 
-Pipeline stages
-- Checkout code from the repository.
-- Set up Python environment version 3.10.
-- Install pytest dependency.
-- Execute unit test suite.
+API endpoints
+- POST /users/ to create a user account.
+- GET /users/ to list all user records.
+- GET /users/{id} to retrieve a user by identifier.
+- PUT /users/{id} to update existing user data.
+- DELETE /users/{id} to remove a user record.
 
 Tech stack
 - Python
+- FastAPI
+- Uvicorn
 - Pytest
 - GitHub Actions
 
 How to run tests locally
-1. Install pytest using pip install pytest.
-2. Run pytest tests/ in your terminal.
+1. Install dependencies using pip install -r requirements.txt.
+2. Run pytest --cov=src tests/ to execute test suites and check code coverage.
 
-CI Pipeline Status
-![CI Pipeline](images/ci_pipeline.png)
