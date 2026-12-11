@@ -21,3 +21,5 @@ How to run tests locally
 1. Install dependencies using pip install -r requirements.txt.
 2. Run pytest --cov=src tests/ to execute test suites and check code coverage.
 
+![CI Pipeline](ci_pipeline.png)
+
