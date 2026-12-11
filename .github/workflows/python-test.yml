@@ -22,4 +22,4 @@ jobs:
         pip install fastapi uvicorn pytest httpx pytest-cov
     - name: Test with pytest and coverage
       run: |
-        pytest --cov=src --cov-fail-under=80 tests/
+        python -m pytest --cov=src --cov-fail-under=80 tests/
